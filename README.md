@@ -6,30 +6,31 @@
     <h5>I am a front-end developer, I had been learning programing since 2019 at school and by myself education, and I have 1 year in the real business environment of programing, in my years or programming I learn about analysis and design of systems (theoretically and practically), management of database, web development and design. And since I start programing, I had make myself an enthusiastic lover of programming with the determination of learning more.</h3>
 </div>
 
-  ### about me:
- 
- - I am currently a student at the ITLA. 👨‍🎓
- - I am currently studying Artificial Intelligence at ITLA. 👨‍💻
- - I want to learn new things. 👨‍🔬
- - And wherever I am; I want to participate and help. 🙋‍♂️
+### about me:
 
-   <h3 align="left">Connect with me in:</h3>
-   <div align="left">
-   <a href="https://linkedin.com/in/angel-gabriel-nuñez-beltre-b00b3425b" target="blank">
-         <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="angel-gabriel-nuñez-beltre-b00b3425b" height="30" width="40" />
-   </a>
-   <a href="mailto:angelbeltrea.20@gmail.com?Subject=From%20github">
-         <img align="center" src="https://github.com/gilbarbara/logos/blob/main/logos/google-gmail.svg" alt="angelbeltrea.20@gmail.com" height="30" width="40" />
-   </a>
-   </div>
-      <h3 align="left">My portfolio:</h3>
-   <div align="left">
+- I am graduated from Artificial Intelligence at ITLA.
+- I am always learning new things.
+- Wherever I am, I want to be as helpful as possible.
+
+<h3 align="left">Connect with me in:</h3>
+<div align="left">
+    <a href="https://linkedin.com/in/angel-gabriel-nuñez-beltre-b00b3425b" target="blank">
+            <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="angel-gabriel-nuñez-beltre-b00b3425b" height="30" width="40" />
+    </a>
+    <a href="mailto:angelbeltrea.20@gmail.com?Subject=From%20github">
+            <img align="center" src="https://github.com/gilbarbara/logos/blob/main/logos/google-gmail.svg" alt="angelbeltrea.20@gmail.com" height="30" width="40" />
+    </a>
+</div>
+
+<h3 align="left">My portfolio:</h3>
+<div align="left">
     <a href="https://angelg-portfolio.netlify.app/" target="blank">
-         <img align="center" src="https://angelg-portfolio.netlify.app/_astro/Logo.BGmJgacQ.png" alt="angel-Portfolio" height="40" width="40" />
-   </a>
-   </div>
-   <h3 align="left">Languages and Tools:</h3>
-    <div align="left">
+            <img align="center" src="https://angelg-portfolio.netlify.app/_astro/Logo.BGmJgacQ.png" alt="angel-Portfolio" height="40" width="40" />
+    </a>
+</div>
+
+<h3 align="left">Languages and Tools:</h3>
+<div align="left">
     <a href="https://www.w3schools.com/css/" target="_blank"> 
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
     </a> 
@@ -70,6 +71,7 @@
         <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" alt="React" width="40" height="40"/> 
     </a>
 </div>&nbsp;
+
 <div>
     <img align="center" src="https://github-readme-stats.vercel.app/api?username=angelgab006&show_icons=true&locale=en" alt="angelgab006" />
 </div>&nbsp;
@@ -85,5 +87,3 @@
     <img alt="github-snake" src="./src/Snake.png" />
     </picture>
 </div>
-
-
