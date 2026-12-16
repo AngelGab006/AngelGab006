@@ -78,7 +78,12 @@
 </div>
 
 ### my workflow
-
-![snake gif](https://github.com/angelgab006/angelgab006/blob/output/github-snake-dark.svg)
+<div align="center">
+    <picture align="center">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/AngelGab006/AngelGab006/blob/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/AngelGab006/AngelGab006/blob/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="./src/Snake.png" />
+    </picture>
+</div>
 
 
